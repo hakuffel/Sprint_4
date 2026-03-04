@@ -24,6 +24,7 @@
 - `test_get_books_for_children_books_not_for_children` — проверка, что книги с возрастным рейтингом не попадают в список для детей
 
 ## Тесты метода get_list_of_favorites_books
+- ` def test_get_list_of_favorites_books_with_two_books` - проверка получения списка избранного с добавлением двух книг
 - `test_get_list_of_favorites_books_without_books` — проверка получения списка избранного, когда книг нет
 
 ## Тесты метода add_book_in_favorites
@@ -31,4 +32,5 @@
 - `test_add_book_in_favorites_with_nonexists_book_name` — проверка добавления несуществующей книги в избранное (не должна добавляться)
 
 ## Тесты метода delete_book_from_favorites
-- `test_delete_book_from_favorites_delete_two_books` (параметризованный) — проверка удаления книг из избранного# Sprint_4
+- `test_delete_book_from_favorites_delete_two_books` (параметризованный) — проверка удаления книг из избранного
+

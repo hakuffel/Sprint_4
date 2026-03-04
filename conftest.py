@@ -20,3 +20,4 @@ def books_not_for_children(add_two_books):
     add_two_books.set_book_genre('Гордость и предубеждение и зомби', 'Ужасы')
     add_two_books.set_book_genre('Что делать, если ваш кот хочет вас убить', 'Детективы')
     return add_two_books
+
